@@ -1,13 +1,14 @@
 {
  "id": "./",
- "name": "Matant",
+ "name": "Matant — Matematik ve Fonksiyon Oyunu",
  "short_name": "Matant",
+ "description": "Fonksiyon grafikleri çizerek karıncayı hedef noktalara ulaştırdığın interaktif matematik oyunu.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "any",
- "background_color": "#ffffff",
- "theme_color": "#000000",
+ "background_color": "#0b0f19",
+ "theme_color": "#0b0f19",
  "icons": [
   {
    "src": "icon-192.png",
