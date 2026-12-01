@@ -1829,7 +1829,7 @@ function genCubicRoots(x0,x1,y0,y1,ri){
               const y=f(A.x+dir*u/4);
               if(y<y0-2||y>y1+2){ok=false;break}}
             if(!ok)continue;
-            cands.push({distinct,goodY:GOOD_Y.includes(yc),a,roots:rs,M:[{x:xb,y:yb}],B:{x:xc,y:yc}})}}}}
+            cands.push({distinct,goodY:GOOD_Y.includes(yc),a,roots:rs,M:[{x:xb,y:yb}],B:{x:xc,y:yc}})}}}}}
   if(!cands.length)return false;
   const dist3=cands.filter(c=>c.distinct===3);
   const p1=dist3.length?dist3:cands;
@@ -2233,7 +2233,7 @@ function applyLang(){
   $('mcx').textContent=tr.mcx;
   document.querySelectorAll('#list input').forEach(inp=>{inp.placeholder=tr.ph});
   setStartLabel();
-  if(!clr.hidden)renderColors();
+  if(!$('clr').hidden)renderColors();
   if(G.on&&G.B){announce();if(G.walking)say(tr.walking)}
   else if(!G.on){say(hasSave()?tr.savedMsg(RUN.score):tr.initSt)}
   cshow();
